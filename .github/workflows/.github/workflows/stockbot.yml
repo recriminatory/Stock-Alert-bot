@@ -1,0 +1,47 @@
+name: stockbot
+
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test message"
+        type: boolean
+        default: false
+  schedule:
+    # Backup timer. GitHub can run this late or skip it, so cron-job.org is the main one.
+    - cron: "11,41 5-20 * * *"
+      timezone: "America/Los_Angeles"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stockbot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python3 bot.py ${{ inputs.test && '--test' || '' }}
+
+      - name: Remember what was already sent
+        if: always()
+        run: |
+          if [ -f state.json ]; then
+            git config user.name "stockbot"
+            git config user.email "stockbot@users.noreply.github.com"
+            git add state.json
+            git diff --cached --quiet || (git commit -qm "state" && git pull --rebase -q && git push -q)
+          fi
