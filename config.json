@@ -1,0 +1,99 @@
+{
+  "timezone": "America/Los_Angeles",
+  "big_move_step_pct": 5,
+  "news_lookback_hours": 18,
+  "news_max_per_run": 10,
+  "news_max_per_company": 2,
+  "google_news_companies_per_run": 12,
+  "blocked_news_sources": ["MarketBeat", "Defense World", "ETF Daily News"],
+
+  "watchlist": [
+    {"symbol": "NVDA", "names": ["Nvidia", "NVDA"]},
+    {"symbol": "CRWV", "names": ["CoreWeave", "CRWV"]},
+    {"symbol": "ANT", "names": ["Anthropic"]},
+    {"symbol": "MU", "names": ["Micron"]},
+    {"symbol": "AAPL", "names": ["Apple", "iPhone", "AAPL"]},
+    {"symbol": "TSLA", "names": ["Tesla", "TSLA"]},
+    {"symbol": "SPCX", "names": ["SpaceX", "Starlink", "SPCX"]},
+    {"symbol": "AMD", "names": ["AMD", "Advanced Micro Devices"]},
+    {"symbol": "META", "names": ["Meta", "Instagram", "WhatsApp"]},
+    {"symbol": "AMZN", "names": ["Amazon", "AWS", "AMZN"]},
+    {"symbol": "MSFT", "names": ["Microsoft", "MSFT"]},
+    {"symbol": "GOOGL", "names": ["Google", "Alphabet", "GOOGL"]},
+    {"symbol": "GOOG", "names": ["GOOG"], "news": false},
+    {"symbol": "INTC", "names": ["Intel", "INTC"]},
+    {"symbol": "ORCL", "names": ["Oracle", "ORCL"]},
+    {"symbol": "HOOD", "names": ["Robinhood"]},
+    {"symbol": "NFLX", "names": ["Netflix", "NFLX"]},
+    {"symbol": "NBIS", "names": ["Nebius", "NBIS"]},
+    {"symbol": "COIN", "names": ["Coinbase"]},
+    {"symbol": "BE", "names": ["Bloom Energy"]},
+    {"symbol": "CRWD", "names": ["CrowdStrike", "CRWD"]},
+    {"symbol": "IREN", "names": ["IREN"]},
+    {"symbol": "SOFI", "names": ["SoFi"]},
+    {"symbol": "DELL", "names": ["Dell"]},
+    {"symbol": "NKE", "names": ["Nike", "NKE"]},
+    {"symbol": "PLTR", "names": ["Palantir", "PLTR"]},
+    {"symbol": "AXP", "names": ["American Express", "Amex", "AXP"]},
+    {"symbol": "ADBE", "names": ["Adobe", "ADBE"]},
+    {"symbol": "CELH", "names": ["Celsius Holdings", "Celsius stock", "CELH"]},
+    {"symbol": "HNST", "names": ["Honest Company", "Honest Co", "HNST"]},
+    {"symbol": "ZETA", "names": ["Zeta Global", "ZETA"]},
+    {"symbol": "WYNN", "names": ["Wynn", "WYNN"]},
+    {"symbol": "RIVN", "names": ["Rivian", "RIVN"]},
+    {"symbol": "MRVL", "names": ["Marvell", "MRVL"]},
+    {"symbol": "F", "names": ["Ford"]}
+  ],
+
+  "market_index": ["SPY", "QQQ", "SMH"],
+
+  "industry_topics": [
+    "semiconductor industry",
+    "AI data center spending",
+    "electric vehicle industry",
+    "crypto regulation",
+    "fintech banking regulation"
+  ],
+
+  "x_daily_post_limit": 60,
+  "x_accounts": ["federalreserve", "BLS_gov", "BEA_news", "nvidia", "AnthropicAI", "SpaceX", "elonmusk"],
+
+  "market_holidays": [
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+    "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"
+  ],
+  "early_closes": ["2027-11-26"],
+
+  "economic_events": {
+    "jobs": {
+      "label": "Jobs report", "time_et": "08:30", "search": "jobs report nonfarm payrolls",
+      "dates": ["2027-01-08", "2027-02-05", "2027-03-05", "2027-04-02", "2027-05-07", "2027-06-04",
+                "2027-07-02", "2027-08-06", "2027-09-03", "2027-10-08", "2027-11-05", "2027-12-03"]
+    },
+    "cpi": {
+      "label": "CPI (consumer inflation)", "time_et": "08:30", "search": "CPI inflation report",
+      "dates": ["2027-01-13", "2027-02-11", "2027-03-10", "2027-04-13", "2027-05-12", "2027-06-10",
+                "2027-07-14", "2027-08-11", "2027-09-14", "2027-10-14", "2027-11-10", "2027-12-10"]
+    },
+    "ppi": {
+      "label": "PPI (producer prices)", "time_et": "08:30", "search": "producer price index report",
+      "dates": ["2027-01-14", "2027-02-12", "2027-03-12", "2027-04-14", "2027-05-13", "2027-06-11",
+                "2027-07-15", "2027-08-10", "2027-09-10", "2027-10-15", "2027-11-12", "2027-12-15"]
+    },
+    "gdp": {
+      "label": "GDP (economic growth)", "time_et": "08:30", "search": "US GDP report",
+      "dates": ["2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25",
+                "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"]
+    },
+    "pce": {
+      "label": "PCE (Fed's preferred inflation gauge)", "time_et": "08:30", "search": "PCE inflation report",
+      "dates": ["2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25",
+                "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"]
+    },
+    "fomc": {
+      "label": "FOMC rate decision", "time_et": "14:00", "search": "Federal Reserve rate decision",
+      "dates": ["2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15",
+                "2027-11-17"]
+    }
+  }
+}
